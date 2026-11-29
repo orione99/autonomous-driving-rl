@@ -1,0 +1,208 @@
+{
+  "traffic_benchmark": {
+    "SAC Self-Play": {
+      "track_gp": {
+        "completion_rate_pct": 80.0,
+        "mean_reward": 2696.6,
+        "avg_overtakes": 10.6,
+        "avg_collisions": 14.6,
+        "avg_lap_time_sec": 11.19
+      },
+      "track_chicane": {
+        "completion_rate_pct": 100.0,
+        "mean_reward": 2268.6,
+        "avg_overtakes": 7.0,
+        "avg_collisions": 4.2,
+        "avg_lap_time_sec": 8.57
+      },
+      "track_hairpin": {
+        "completion_rate_pct": 60.0,
+        "mean_reward": 2484.2,
+        "avg_overtakes": 6.4,
+        "avg_collisions": 5.8,
+        "avg_lap_time_sec": 11.38
+      },
+      "track_unseen": {
+        "completion_rate_pct": 80.0,
+        "mean_reward": 1862.5,
+        "avg_overtakes": 4.4,
+        "avg_collisions": 4.4,
+        "avg_lap_time_sec": 8.72
+      }
+    },
+    "SAC Base": {
+      "track_gp": {
+        "completion_rate_pct": 60.0,
+        "mean_reward": 1819.3,
+        "avg_overtakes": 6.8,
+        "avg_collisions": 5.2,
+        "avg_lap_time_sec": 10.49
+      },
+      "track_chicane": {
+        "completion_rate_pct": 100.0,
+        "mean_reward": 2258.6,
+        "avg_overtakes": 7.8,
+        "avg_collisions": 4.2,
+        "avg_lap_time_sec": 8.42
+      },
+      "track_hairpin": {
+        "completion_rate_pct": 80.0,
+        "mean_reward": 2652.9,
+        "avg_overtakes": 7.4,
+        "avg_collisions": 4.8,
+        "avg_lap_time_sec": 13.04
+      },
+      "track_unseen": {
+        "completion_rate_pct": 100.0,
+        "mean_reward": 2369.1,
+        "avg_overtakes": 8.8,
+        "avg_collisions": 9.4,
+        "avg_lap_time_sec": 8.79
+      }
+    },
+    "PPO Continuo": {
+      "track_gp": {
+        "completion_rate_pct": 100.0,
+        "mean_reward": 2644.9,
+        "avg_overtakes": 11.4,
+        "avg_collisions": 26.6,
+        "avg_lap_time_sec": 11.57
+      },
+      "track_chicane": {
+        "completion_rate_pct": 80.0,
+        "mean_reward": 1912.1,
+        "avg_overtakes": 5.8,
+        "avg_collisions": 10.2,
+        "avg_lap_time_sec": 8.66
+      },
+      "track_hairpin": {
+        "completion_rate_pct": 0.0,
+        "mean_reward": 1775.2,
+        "avg_overtakes": 6.4,
+        "avg_collisions": 15.6,
+        "avg_lap_time_sec": null
+      },
+      "track_unseen": {
+        "completion_rate_pct": 60.0,
+        "mean_reward": 1512.7,
+        "avg_overtakes": 6.4,
+        "avg_collisions": 27.0,
+        "avg_lap_time_sec": 10.11
+      }
+    },
+    "PPO Discreto": {
+      "track_gp": {
+        "completion_rate_pct": 100.0,
+        "mean_reward": 2648.5,
+        "avg_overtakes": 9.4,
+        "avg_collisions": 16.6,
+        "avg_lap_time_sec": 11.39
+      },
+      "track_chicane": {
+        "completion_rate_pct": 60.0,
+        "mean_reward": 1520.1,
+        "avg_overtakes": 5.4,
+        "avg_collisions": 4.0,
+        "avg_lap_time_sec": 8.36
+      },
+      "track_hairpin": {
+        "completion_rate_pct": 100.0,
+        "mean_reward": 2856.7,
+        "avg_overtakes": 7.2,
+        "avg_collisions": 7.0,
+        "avg_lap_time_sec": 13.41
+      },
+      "track_unseen": {
+        "completion_rate_pct": 100.0,
+        "mean_reward": 2182.8,
+        "avg_overtakes": 8.6,
+        "avg_collisions": 16.6,
+        "avg_lap_time_sec": 8.95
+      }
+    },
+    "DQN Discreto": {
+      "track_gp": {
+        "completion_rate_pct": 100.0,
+        "mean_reward": 2490.4,
+        "avg_overtakes": 5.4,
+        "avg_collisions": 24.6,
+        "avg_lap_time_sec": 13.26
+      },
+      "track_chicane": {
+        "completion_rate_pct": 100.0,
+        "mean_reward": 2038.5,
+        "avg_overtakes": 7.2,
+        "avg_collisions": 22.0,
+        "avg_lap_time_sec": 10.49
+      },
+      "track_hairpin": {
+        "completion_rate_pct": 20.0,
+        "mean_reward": 1535.2,
+        "avg_overtakes": 4.6,
+        "avg_collisions": 26.4,
+        "avg_lap_time_sec": 13.83
+      },
+      "track_unseen": {
+        "completion_rate_pct": 100.0,
+        "mean_reward": 2049.1,
+        "avg_overtakes": 4.2,
+        "avg_collisions": 18.4,
+        "avg_lap_time_sec": 10.25
+      }
+    }
+  },
+  "duels_1v1": {
+    "SAC Self-Play vs PPO Continuo": {
+      "track_gp": {
+        "win_rate_a_pct": 0.0,
+        "win_rate_b_pct": 100.0,
+        "avg_overtakes_a": 9.25,
+        "avg_collisions_a": 12.0
+      },
+      "track_chicane": {
+        "win_rate_a_pct": 50.0,
+        "win_rate_b_pct": 50.0,
+        "avg_overtakes_a": 5.0,
+        "avg_collisions_a": 8.5
+      },
+      "track_hairpin": {
+        "win_rate_a_pct": 100.0,
+        "win_rate_b_pct": 0.0,
+        "avg_overtakes_a": 3.75,
+        "avg_collisions_a": 8.5
+      },
+      "track_unseen": {
+        "win_rate_a_pct": 0.0,
+        "win_rate_b_pct": 100.0,
+        "avg_overtakes_a": 5.75,
+        "avg_collisions_a": 9.25
+      }
+    },
+    "SAC Self-Play vs SAC Base": {
+      "track_gp": {
+        "win_rate_a_pct": 50.0,
+        "win_rate_b_pct": 50.0,
+        "avg_overtakes_a": 13.5,
+        "avg_collisions_a": 9.0
+      },
+      "track_chicane": {
+        "win_rate_a_pct": 50.0,
+        "win_rate_b_pct": 50.0,
+        "avg_overtakes_a": 12.75,
+        "avg_collisions_a": 7.25
+      },
+      "track_hairpin": {
+        "win_rate_a_pct": 75.0,
+        "win_rate_b_pct": 25.0,
+        "avg_overtakes_a": 6.75,
+        "avg_collisions_a": 4.5
+      },
+      "track_unseen": {
+        "win_rate_a_pct": 50.0,
+        "win_rate_b_pct": 50.0,
+        "avg_overtakes_a": 12.75,
+        "avg_collisions_a": 12.25
+      }
+    }
+  }
+}

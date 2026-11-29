@@ -1,0 +1,5 @@
+gymnasium>=1.0.0
+stable-baselines3>=2.4.0
+torch>=2.5.0
+numpy>=2.0.0
+pygame>=2.6.0
